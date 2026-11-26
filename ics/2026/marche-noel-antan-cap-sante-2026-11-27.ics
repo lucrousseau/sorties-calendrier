@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Quebec//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:marche-noel-antan-cap-sante-2026-11-27@sorties-quebec
+DTSTAMP:20261126T163858Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Marché et artisans – Marché du Noël d'antan à Cap-Santé
+LOCATION:Place de l'Église\, 30 Place de l'Église\, Cap-Santé\, QC G0A 1
+ L0
+URL:https://www.quebec-cite.com/fr/quoi-faire-quebec/evenements/marche-du-n
+ oel-dantan-de-cap-sante
+DESCRIPTION:Plus de 70 artisans dans un village patrimonial\, ambiance de N
+ oël d'autrefois. Samedi 10 h à 21 h 30. Entrée gratuite.\n\nhttps://www
+ .quebec-cite.com/fr/quoi-faire-quebec/evenements/marche-du-noel-dantan-de-
+ cap-sante
+END:VEVENT
+END:VCALENDAR

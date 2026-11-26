@@ -22,16 +22,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:jill-barber-christmas-palais-montcalm-2026-12-10@sorties-quebec
-DTSTAMP:20261015T154137Z
+DTSTAMP:20261126T163858Z
 DTSTART;TZID=America/Toronto:20261210T193000
 DTEND;TZID=America/Toronto:20261210T213000
-SUMMARY:Concert – Jill Barber\, A Holly Jolly Christmas
+SUMMARY:Concert intime – A Holly Jolly Jill Barber Christmas
 LOCATION:Salle Raoul-Jobin\, Palais Montcalm\, 995 place D'Youville\, Québ
- ec
+ ec\, QC
 URL:https://www.palaismontcalm.ca/concert-spectacle-quebec/jill-barber-10-d
  ecembre-2026/
-DESCRIPTION:Jazz vocal de Noël inspiré de Bing Crosby\, Ella Fitzgerald e
- t Nat King Cole. 52\,95 $.\n\nhttps://www.palaismontcalm.ca/concert-specta
- cle-quebec/jill-barber-10-decembre-2026/
+DESCRIPTION:Jazz vocal de Noël. Billet 52\,95 $.\n\nhttps://www.palaismont
+ calm.ca/concert-spectacle-quebec/jill-barber-10-decembre-2026/
 END:VEVENT
 END:VCALENDAR

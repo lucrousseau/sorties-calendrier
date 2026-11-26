@@ -22,16 +22,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:dan-thouin-trio-charlie-brown-palais-montcalm-2026-12-04@sorties-quebec
-DTSTAMP:20261112T164116Z
+DTSTAMP:20261126T163858Z
 DTSTART;TZID=America/Toronto:20261204T193000
 DTEND;TZID=America/Toronto:20261204T213000
 SUMMARY:Concert intime – Dan Thouin Trio\, Joyeux Noël\, Charlie Brown!
 LOCATION:Salle Raoul-Jobin\, Palais Montcalm\, 995 place D'Youville\, Québ
- ec
+ ec\, QC
 URL:https://panm360.com/en/agenda/dan-thouin-trio-joyeux-noel-charlie-brown
  -a-la-salle-raoul-jobin/
-DESCRIPTION:Trio jazz instrumental autour de la musique de Noël de Charlie
-  Brown (Vince Guaraldi). De 25 $ à 54\,95 $.\n\nhttps://panm360.com/en/ag
- enda/dan-thouin-trio-joyeux-noel-charlie-brown-a-la-salle-raoul-jobin/
+DESCRIPTION:Trio jazz et musique de Vince Guaraldi pour Noël. Billets de 2
+ 5 $ à 54\,95 $.\n\nhttps://panm360.com/en/agenda/dan-thouin-trio-joyeux-n
+ oel-charlie-brown-a-la-salle-raoul-jobin/
 END:VEVENT
 END:VCALENDAR
