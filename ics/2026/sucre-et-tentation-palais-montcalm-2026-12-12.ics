@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Quebec//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sucre-et-tentation-palais-montcalm-2026-12-12@sorties-quebec
+DTSTAMP:20261203T163912Z
+DTSTART;TZID=America/Toronto:20261212T200000
+DTEND;TZID=America/Toronto:20261212T220000
+SUMMARY:Burlesque et coquin – Sucre et Tentation
+LOCATION:Salle D'Youville\, Palais Montcalm\, 995 place D'Youville\, Québe
+ c
+URL:https://www.palaismontcalm.ca/concert-spectacle-quebec/sucre-et-tentati
+ on-hommage-burlesque-a-casse-noisette/
+DESCRIPTION:Hommage burlesque à Casse-Noisette par Les Productions Rideau 
+ d'Or. 46\,50 $.\n\nhttps://www.palaismontcalm.ca/concert-spectacle-quebec/
+ sucre-et-tentation-hommage-burlesque-a-casse-noisette/
+END:VEVENT
+END:VCALENDAR
