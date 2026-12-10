@@ -22,13 +22,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:candlelight-noel-cordes-saint-dominique-2026-12-19@sorties-quebec
-DTSTAMP:20261029T155133Z
+DTSTAMP:20261210T163858Z
 DTSTART;TZID=America/Toronto:20261219T183000
 DTEND;TZID=America/Toronto:20261219T193000
-SUMMARY:Concert intime – Candlelight : chants de Noël
+SUMMARY:Concert intime – Candlelight : chants de Noël par un ensemble à
+  cordes
 LOCATION:Église Saint-Dominique\, 175 Grande Allée Ouest\, Québec
 URL:https://feverup.com/m/614293
-DESCRIPTION:Chants de Noël par un ensemble à cordes à la chandelle. Dès
-  35\,64 $.\n\nhttps://feverup.com/m/614293
+DESCRIPTION:Chants de Noël à la chandelle par un ensemble à cordes\, 60 
+ minutes. Billets dès 31\,86 $.\n\nhttps://feverup.com/m/614293
 END:VEVENT
 END:VCALENDAR

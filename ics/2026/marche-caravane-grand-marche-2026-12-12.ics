@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Quebec//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:marche-caravane-grand-marche-2026-12-12@sorties-quebec
+DTSTAMP:20261210T163858Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Marché et artisans – Marché Caravane
+LOCATION:Grand Marché de Québec\, 220 boulevard Wilfrid-Hamel\, Québec
+URL:https://voilaquebec.com/evenement/marche-caravane-au-grand-marche-de-qu
+ ebec-12-et-13-decembre/
+DESCRIPTION:Marché de créateurs\, d'artisans et de petites entreprises d'
+ ici\, samedi et dimanche de 9 h à 17 h. Prix d'entrée à confirmer.\n\nh
+ ttps://voilaquebec.com/evenement/marche-caravane-au-grand-marche-de-quebec
+ -12-et-13-decembre/
+END:VEVENT
+END:VCALENDAR
