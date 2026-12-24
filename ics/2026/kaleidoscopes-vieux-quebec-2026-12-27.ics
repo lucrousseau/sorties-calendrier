@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Quebec//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:kaleidoscopes-vieux-quebec-2026-12-27@sorties-quebec
+DTSTAMP:20261224T163824Z
+DTSTART;TZID=America/Toronto:20261227T140000
+DTEND;TZID=America/Toronto:20261227T210000
+SUMMARY:Festival et foire – Kaléidoscopes
+LOCATION:Place D'Youville\, Place de l'Hôtel-de-Ville et Jardins de l'Hôt
+ el-de-Ville\, Vieux-Québec
+URL:https://www.quebec-cite.com/fr/quoi-faire-quebec/evenements/kaleidoscop
+ es
+DESCRIPTION:Petit festival gratuit du temps des Fêtes dans le Vieux-Québe
+ c : une dizaine d'artisans dès midi\, un ensemble klezmer et de la musiqu
+ e en plein air. Gratuit\, tous les jours du 27 au 31 décembre\, de 14 h 
+ à 21 h.\n\nhttps://www.quebec-cite.com/fr/quoi-faire-quebec/evenements/ka
+ leidoscopes
+END:VEVENT
+END:VCALENDAR
